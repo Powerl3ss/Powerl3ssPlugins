@@ -33,7 +33,7 @@
     "Author": "Powerl3ss",
     "Name": "BetterChat",
     "InternalName": "BetterChat",
-    "AssemblyVersion": "0.3.43.0",
+    "AssemblyVersion": "0.3.44.0",
     "Description": "",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/BetterChat",
@@ -57,13 +57,13 @@
     "IconUrl": "https://raw.githubusercontent.com/Powerl3ss/BetterChat/main/BetterChat/images/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797284144
+    "LastUpdate": 1797285039
   },
   {
     "Author": "Powerl3ss",
     "Name": "MarketTip",
     "InternalName": "MarketTip",
-    "AssemblyVersion": "0.5.4.0",
+    "AssemblyVersion": "0.5.5.0",
     "Description": "",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/MarketTip",
@@ -88,13 +88,13 @@
     "IconUrl": "https://raw.githubusercontent.com/Powerl3ss/MarketTip/main/MarketTip/images/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797284160
+    "LastUpdate": 1797285041
   },
   {
     "Author": "Powerl3ss",
     "Name": "DailyToDo",
     "InternalName": "Powerl3ssDailyToDo",
-    "AssemblyVersion": "0.2.4.0",
+    "AssemblyVersion": "0.2.5.0",
     "Description": "/dailytodo affiche ou masque le HUD, /dailytodo config ouvre les réglages. Mini Cactpot, livraisons et objectifs personnels, avec détection en jeu expérimentale.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/DailyToDo",
@@ -117,6 +117,6 @@
     "DownloadLinkUpdate": "https://github.com/Powerl3ss/DailyToDo/releases/latest/download/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797284146
+    "LastUpdate": 1797285035
   }
 ]
