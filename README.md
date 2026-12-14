@@ -20,7 +20,7 @@ Une seule ligne à ajouter dans Dalamud pour accéder à tous mes plugins pour F
 | [MiniRadar](https://github.com/Powerl3ss/MiniRadar) | Les joueurs autour de toi sur la minimap : amis, compagnie et autres, chacun sa couleur. |
 | [BetterChat](https://github.com/Powerl3ss/BetterChat) | Un chat moderne à la place du chat du jeu : onglets, recherche, liens cliquables, mentions. |
 | [MarketTip](https://github.com/Powerl3ss/MarketTip) | Les prix du marché dans l'infobulle des objets, en français. |
-| [DailyToDo](https://github.com/Powerl3ss/DailyToDo) | Carnet quotidien et hebdomadaire par personnage, avec tâches personnalisées et réinitialisation automatique. Commandes `/dailytodo` et `/ptodo`. |
+| [DailyToDo](https://github.com/Powerl3ss/DailyToDo) | Objectifs du jour et de la semaine dans un HUD déplaçable, par personnage, avec tâches personnalisées et réinitialisation automatique. Commandes `/dailytodo` et `/ptodo`. |
 
 
-Pour passer de DailyToDo 0.1.0 à 0.1.1, désactive l’ancienne version, redémarre le jeu et installe la nouvelle depuis le catalogue. Le changement d’identifiant préserve les réglages de DailyTodo.
+Pour passer de DailyToDo 0.1.0 à une version plus récente, désactive l’ancienne version, redémarre le jeu et installe la nouvelle depuis le catalogue. Le changement d’identifiant préserve les réglages de DailyTodo.
