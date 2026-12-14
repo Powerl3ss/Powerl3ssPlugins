@@ -33,7 +33,7 @@
     "Author": "Powerl3ss",
     "Name": "BetterChat",
     "InternalName": "BetterChat",
-    "AssemblyVersion": "0.3.49.0",
+    "AssemblyVersion": "0.3.50.0",
     "Description": "",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/BetterChat",
@@ -57,13 +57,13 @@
     "IconUrl": "https://raw.githubusercontent.com/Powerl3ss/BetterChat/main/BetterChat/images/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797288660
+    "LastUpdate": 1797289017
   },
   {
     "Author": "Powerl3ss",
     "Name": "MarketTip",
     "InternalName": "MarketTip",
-    "AssemblyVersion": "0.5.10.0",
+    "AssemblyVersion": "0.5.11.0",
     "Description": "",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/MarketTip",
@@ -88,7 +88,7 @@
     "IconUrl": "https://raw.githubusercontent.com/Powerl3ss/MarketTip/main/MarketTip/images/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797288629
+    "LastUpdate": 1797289008
   },
   {
     "Author": "Powerl3ss",
