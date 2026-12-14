@@ -2,3 +2,4 @@
 Powerl3ss/MiniRadar
 Powerl3ss/BetterChat
 Powerl3ss/MarketTip
+Powerl3ss/DailyToDo
