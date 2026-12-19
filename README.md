@@ -22,6 +22,7 @@ Une seule ligne à ajouter dans Dalamud pour accéder à tous mes plugins pour F
 | [MarketTip](https://github.com/Powerl3ss/MarketTip) | Les prix du marché dans l'infobulle des objets, en français. |
 | [DailyToDo](https://github.com/Powerl3ss/DailyToDo) | Objectifs du jour et de la semaine dans un HUD déplaçable, par personnage, avec tâches personnalisées et réinitialisation automatique. Commandes `/dailytodo` et `/ptodo`. |
 | [Pomme](https://github.com/Powerl3ss/Pomme) | Le titre écouté dans Apple Music, avec sa pochette, dans un HUD déplaçable. Commande `/pomme`. |
+| [Cartographe](https://github.com/Powerl3ss/Cartographe) | Placer les fenêtres de tous les plugins sur une grille, avec aimantation et dispositions enregistrées. Commande `/cartographe`, ou avec l'éditeur d'interface du jeu. |
 
 
 Pour passer de DailyToDo 0.1.0 à une version plus récente, désactive l’ancienne version, redémarre le jeu et installe la nouvelle depuis le catalogue. Le changement d’identifiant préserve les réglages de DailyTodo.
