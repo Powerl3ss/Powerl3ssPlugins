@@ -21,6 +21,7 @@ Une seule ligne à ajouter dans Dalamud pour accéder à tous mes plugins pour F
 | [BetterChat](https://github.com/Powerl3ss/BetterChat) | Un chat moderne à la place du chat du jeu : onglets, recherche, liens cliquables, mentions. |
 | [MarketTip](https://github.com/Powerl3ss/MarketTip) | Les prix du marché dans l'infobulle des objets, en français. |
 | [DailyToDo](https://github.com/Powerl3ss/DailyToDo) | Objectifs du jour et de la semaine dans un HUD déplaçable, par personnage, avec tâches personnalisées et réinitialisation automatique. Commandes `/dailytodo` et `/ptodo`. |
+| [Pomme](https://github.com/Powerl3ss/Pomme) | Le titre écouté dans Apple Music, avec sa pochette, dans un HUD déplaçable. Commande `/pomme`. |
 
 
 Pour passer de DailyToDo 0.1.0 à une version plus récente, désactive l’ancienne version, redémarre le jeu et installe la nouvelle depuis le catalogue. Le changement d’identifiant préserve les réglages de DailyTodo.
