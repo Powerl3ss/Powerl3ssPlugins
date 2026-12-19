@@ -94,7 +94,7 @@
     "Author": "Powerl3ss",
     "Name": "DailyToDo",
     "InternalName": "Powerl3ssDailyToDo",
-    "AssemblyVersion": "0.7.5.0",
+    "AssemblyVersion": "0.7.6.0",
     "Description": "/dailytodo affiche ou masque le HUD, /dailytodo config ouvre les réglages. Missions aléatoires, sociétés alliées, chasse, Mini Cactpot, livraisons, missions des servants et objectifs personnels, cochés automatiquement par la lecture du jeu.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/DailyToDo",
@@ -118,13 +118,13 @@
     "IconUrl": "https://raw.githubusercontent.com/Powerl3ss/DailyToDo/main/DailyToDo/images/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797645375
+    "LastUpdate": 1797645976
   },
   {
     "Author": "Powerl3ss",
     "Name": "Pomme",
     "InternalName": "Pomme",
-    "AssemblyVersion": "0.3.2.0",
+    "AssemblyVersion": "0.3.3.0",
     "Description": "/pomme affiche ou masque le HUD, /pomme config ouvre les réglages. Titre, artiste, album, pochette et progression du morceau en cours dans Apple Music pour Windows, avec précédent, pause et suivant. La musique peut aussi s'afficher dans le titre du personnage avec Honorific.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/Pomme",
@@ -149,6 +149,6 @@
     "IconUrl": "https://raw.githubusercontent.com/Powerl3ss/Pomme/main/Pomme/images/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797645435
+    "LastUpdate": 1797645971
   }
 ]
