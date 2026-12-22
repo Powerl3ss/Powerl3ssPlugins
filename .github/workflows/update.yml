@@ -40,8 +40,12 @@ jobs:
         git add repo.json
         if ! git diff --cached --quiet; then
           git commit -m "Update repo.json"
-          git push origin main
-          exit 0
+          # Jusqu'à cinq essais : une coupure réseau ou une autre publication ne doit pas faire perdre la mise à jour.
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin main && exit 0
+            sleep $((i * 5))
+          done
+          exit 1
         fi
 
         # GitHub coupe les tâches planifiées après 60 jours sans activité sur le dépôt.
