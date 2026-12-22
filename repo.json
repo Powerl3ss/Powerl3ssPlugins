@@ -220,7 +220,7 @@
     "Author": "Powerl3ss",
     "Name": "Mue",
     "InternalName": "Mue",
-    "AssemblyVersion": "0.3.1.0",
+    "AssemblyVersion": "0.3.2.0",
     "Description": "Version de test. Donne en direct la couleur de peau du personnage aux ailes du mod « Ailes de demon (animees) », avec l'option de couleur « Celle du personnage ». /mue affiche l'état, /mue lumiere 100 règle la luminosité.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/Mue",
@@ -242,6 +242,6 @@
     "DownloadLinkUpdate": "https://github.com/Powerl3ss/Mue/releases/latest/download/latest.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797968453
+    "LastUpdate": 1797968745
   }
 ]
