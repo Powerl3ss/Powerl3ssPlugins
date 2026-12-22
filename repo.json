@@ -63,7 +63,7 @@
     "Author": "Powerl3ss",
     "Name": "MarketTip",
     "InternalName": "MarketTip",
-    "AssemblyVersion": "0.9.0.0",
+    "AssemblyVersion": "0.9.1.0",
     "Description": "",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/MarketTip",
@@ -88,13 +88,13 @@
     "IconUrl": "https://raw.githubusercontent.com/Powerl3ss/MarketTip/main/MarketTip/images/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797930542
+    "LastUpdate": 1797931418
   },
   {
     "Author": "Powerl3ss",
     "Name": "DailyToDo",
     "InternalName": "Powerl3ssDailyToDo",
-    "AssemblyVersion": "0.12.0.0",
+    "AssemblyVersion": "0.12.1.0",
     "Description": "/dailytodo affiche ou masque le HUD, /dailytodo config ouvre les réglages. Missions aléatoires, sociétés alliées, chasse, Mini Cactpot, livraisons, missions des servants et objectifs personnels, cochés automatiquement par la lecture du jeu.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/DailyToDo",
@@ -118,13 +118,13 @@
     "IconUrl": "https://raw.githubusercontent.com/Powerl3ss/DailyToDo/main/DailyToDo/images/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797930535
+    "LastUpdate": 1797931410
   },
   {
     "Author": "Powerl3ss",
     "Name": "Pomme",
     "InternalName": "Pomme",
-    "AssemblyVersion": "0.8.0.0",
+    "AssemblyVersion": "0.8.1.0",
     "Description": "/pomme affiche ou masque le HUD, /pomme config ouvre les réglages. Titre, artiste, album, pochette et progression du morceau en cours dans Apple Music pour Windows, avec précédent, pause et suivant. La musique peut aussi s'afficher dans le titre du personnage avec Honorific.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/Pomme",
@@ -149,13 +149,13 @@
     "IconUrl": "https://raw.githubusercontent.com/Powerl3ss/Pomme/main/Pomme/images/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797930524
+    "LastUpdate": 1797931422
   },
   {
     "Author": "Powerl3ss",
     "Name": "Cartographe",
     "InternalName": "Cartographe",
-    "AssemblyVersion": "0.5.0.0",
+    "AssemblyVersion": "0.5.1.0",
     "Description": "/cartographe ouvre le mode placement : chaque fenêtre de plugin reçoit un cadre et se glisse à la souris, même verrouillée. Elle se colle aux bords et au milieu de l'écran, aux autres fenêtres ou à la grille. Les dispositions s'enregistrent et s'appliquent d'un clic ou avec /cartographe Nom. Le mode peut s'ouvrir avec l'éditeur d'interface du jeu.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/Cartographe",
@@ -183,13 +183,13 @@
     "IconUrl": "https://raw.githubusercontent.com/Powerl3ss/Cartographe/main/Cartographe/images/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797930532
+    "LastUpdate": 1797931414
   },
   {
     "Author": "Powerl3ss",
     "Name": "BigBrother",
     "InternalName": "BigBrother",
-    "AssemblyVersion": "0.7.0.0",
+    "AssemblyVersion": "0.7.1.0",
     "Description": "/bigbrother affiche ou masque le HUD, /bigbrother config ouvre les réglages. Liste des joueurs qui ciblent ton personnage, avec l'heure du regard, et l'historique de ceux qui ne te ciblent plus ; un clic sur un nom cible ce joueur. Son et message dans le chat en option. Lecture directe de la mémoire du jeu, quelques fois par seconde, sans allocation tant que rien ne change.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Powerl3ss/BigBrother",
@@ -214,6 +214,6 @@
     "IconUrl": "https://raw.githubusercontent.com/Powerl3ss/BigBrother/main/BigBrother/images/icon.png",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797930525
+    "LastUpdate": 1797931417
   }
 ]
