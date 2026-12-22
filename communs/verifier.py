@@ -10,7 +10,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 # Ces fichiers doivent être présents dans tous les plugins.
-REQUIRED = ("Tip.cs", "SettingsPanel.cs", "Common.cs")
+REQUIRED = ("Theme.cs", "Tip.cs", "SettingsPanel.cs", "Common.cs")
 # Le chat n'est pas un HUD : il relie les mêmes réglages, mais avec les siens.
 EXCEPTIONS = {("BetterChat", "SharedLook.cs")}
 
