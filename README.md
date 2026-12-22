@@ -24,6 +24,7 @@ Une seule ligne à ajouter dans Dalamud pour accéder à tous mes plugins pour F
 | [Pomme](https://github.com/Powerl3ss/Pomme) | Le titre écouté dans Apple Music, avec sa pochette, dans un HUD déplaçable. Commande `/pomme`. |
 | [Cartographe](https://github.com/Powerl3ss/Cartographe) | Placer les fenêtres de tous les plugins sur une grille, avec aimantation et dispositions enregistrées. Commande `/cartographe`, ou avec l'éditeur d'interface du jeu. |
 | [BigBrother](https://github.com/Powerl3ss/BigBrother) | Les joueurs qui te ciblent, dans un HUD léger : un clic sur un nom pour le cibler à ton tour. Commande `/bigbrother`. |
+| [Mue](https://github.com/Powerl3ss/Mue) | Version de test. La couleur de peau du personnage, en direct, sur les ailes du mod « Ailes de demon (animees) ». Commande `/mue`. |
 
 
 Pour passer de DailyToDo 0.1.0 à une version plus récente, désactive l’ancienne version, redémarre le jeu et installe la nouvelle depuis le catalogue. Le changement d’identifiant préserve les réglages de DailyTodo.
