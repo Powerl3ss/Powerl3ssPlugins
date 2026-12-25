@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Regroupe le repo.json de chaque plugin listé dans plugins.txt en un seul repo.json.
 
-Si un dépôt est illisible ou invalide, le script s'arrête sans rien écrire :
-le repo.json déjà publié reste en place plutôt que de perdre un plugin.
+Si un dépôt est illisible ou invalide, sa dernière version publiée est gardée telle quelle, et les autres plugins
+sont mis à jour normalement. S'il n'a encore jamais été publié, le script s'arrête sans rien écrire.
 """
 import json
 import subprocess
@@ -47,6 +47,16 @@ def fetch_manifests(repo):
     return manifests
 
 
+def published(repo):
+    """Ce que le repo.json commun contient déjà pour ce dépôt."""
+    try:
+        current = json.loads((ROOT / "repo.json").read_text(encoding="utf-8-sig"))
+    except (OSError, ValueError):
+        return []
+    prefix = f"https://github.com/{repo}/".lower()
+    return [m for m in current if m.get("DownloadLinkInstall", "").lower().startswith(prefix)]
+
+
 def main():
     merged = []
     seen = set()
@@ -54,7 +64,10 @@ def main():
         try:
             manifests = fetch_manifests(repo)
         except Exception as error:
-            sys.exit(f"{repo} : {error}")
+            manifests = published(repo)
+            if not manifests:
+                sys.exit(f"{repo} : {error}")
+            print(f"::warning::{repo} est illisible, sa dernière version connue est gardée : {error}")
 
         for manifest in manifests:
             name = manifest["InternalName"].lower()
